@@ -1,0 +1,7 @@
+{
+  "name": "Hand-Controlled Pac-Man 3D",
+  "description": "A real-time 3D Pac-Man game controlled by your index finger using MediaPipe hand tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
